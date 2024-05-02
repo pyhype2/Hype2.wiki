@@ -1,1 +1,1 @@
-[[Quick Installa]]
+[[Quick Install]]

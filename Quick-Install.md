@@ -26,19 +26,19 @@ iface  inet manual
 NB:You can also create the bridge in cli, please refer to : https://www.baeldung.com/linux/bridging-network-interfaces as example.
 
 ## 2 - Install git and clone the repo
-
-`apt install git`
-`git clone https://github.com/pyhype2/Hype2.git`
-
+```
+apt install git
+git clone https://github.com/pyhype2/Hype2.git
+```
 ## 3 - Start the install script
 ```
 cd Hype2
-
 sh ./install.sh
 ```
 
 ## 4 - Start
 
-
-`python3 ./app.py`
-`and go to https://your_ip/`
+```
+python3 ./app.py
+and go to https://your_ip/
+```

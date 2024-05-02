@@ -5,6 +5,7 @@
 [[Manual Install]]
 
 # Usage
+## Creation
 [[Create Network]]
 
 [[Create Container]]
@@ -12,11 +13,14 @@
 [[Push ISO]]
 
 [[Create Virtual Machine]]
-
+## Edit
 [[Edit VM]]
 
 [[Edit Container]]
-
+## Delete
 [[Delete Virtual Machine]]
+## Snapshot
+[[Create a snapshot]]
+[[Reverse Snapshot]]
 
 # Running Windows

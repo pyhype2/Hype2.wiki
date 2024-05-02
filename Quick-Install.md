@@ -11,6 +11,7 @@ ip your fixed IP netmask your netmask (example: 255.255.255.0)
 gateway your gateway
 
 `auto br0`
+
 `iface br0 inet static`
 `bridge_ports`
 `bridge_fd 0`

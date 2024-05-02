@@ -9,6 +9,6 @@ Go on network tab to create a new network using the [+Add network] button.
 
 Then fill all the info : 
 - Network name : name to identify your network (example: no_net)
-- Main interface IP and associated mask : Keep in mind that's this interface will be the network gateway.
+- Main interface name, IP and associated mask : Keep in mind that's this interface will be the network gateway.
 - DHCP : should be the same interface range with a start and a stop.
 

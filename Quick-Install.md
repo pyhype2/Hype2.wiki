@@ -42,3 +42,7 @@ sh ./install.sh
 python3 ./app.py
 and go to https://your_ip/
 ```
+```
+Use *admin@admin.com* 
+Pass: admin
+```

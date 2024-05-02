@@ -18,7 +18,7 @@
 
 [[Edit Container]]
 ## Delete
-[[Delete Virtual Machine]]
+[[Delete Virtual Machine or Container]]
 ## Snapshot
 [[Create a snapshot]]
 

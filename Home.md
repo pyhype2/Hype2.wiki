@@ -1,2 +1,4 @@
-Welcome to the Hype2 wiki!
+Welcome to the Hype2 wiki,
+
+Please read the documentation : 
 [[Hype² Documentation]]

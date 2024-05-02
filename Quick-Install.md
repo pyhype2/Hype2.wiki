@@ -43,6 +43,6 @@ python3 ./app.py
 and go to https://your_ip/
 ```
 ```
-Use *admin@admin.com* 
-Pass: admin
+Login: admin@admin.com
+Pass:  admin
 ```

@@ -21,6 +21,7 @@
 [[Delete Virtual Machine]]
 ## Snapshot
 [[Create a snapshot]]
+
 [[Reverse Snapshot]]
 
 # Running Windows

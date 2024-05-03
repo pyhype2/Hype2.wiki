@@ -4,6 +4,12 @@ On Debian,
 
 ## 1- Create a bridge interface
 
+Install the bridge package:
+```
+apt install bridge-utils
+```
+
+
 On your host, create the bridge interface br0, according to your network with :
 
 int The existing physical interface (example : enp1s0)

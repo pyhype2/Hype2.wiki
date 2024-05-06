@@ -21,7 +21,3 @@ You must also configure the virtio version in the *config.py* file
 ```
 virtuo_file='virtio-win-0.1.229.iso'
 ```
-
-## Load Drivers on Windows install
-
-[On going]

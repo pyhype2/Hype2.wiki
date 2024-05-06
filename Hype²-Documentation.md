@@ -24,7 +24,7 @@
 
 [[Reverse Snapshot]]
 
-# Running Windows
+# Running Windows OS
 
 [[Virtio]]
 

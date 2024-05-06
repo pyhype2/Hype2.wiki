@@ -24,8 +24,13 @@
 
 [[Reverse Snapshot]]
 
-# Running Windows OS
+# Other
+## Running Windows OS
 
 [[Virtio]]
 
 [[Load Drivers, Windows 2019 example]]
+
+## Error and Solution
+
+[[Error and Solution]]

@@ -13,3 +13,8 @@ You will have to put this ISO in :
 ```
 <hype²_folder>/storage/win/
 ```
+You must also configure the virtio version in the *config.py* file
+
+```
+virtuo_file='virtio-win-0.1.229.iso'
+```

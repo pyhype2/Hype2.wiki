@@ -21,3 +21,6 @@ You must also configure the virtio version in the *config.py* file
 ```
 virtuo_file='virtio-win-0.1.229.iso'
 ```
+
+
+For more info, you can also read : [https://developer.ibm.com/articles/l-virtio/](https://developer.ibm.com/articles/l-virtio/)

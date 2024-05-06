@@ -10,6 +10,10 @@ When you arrive to the disk formatting part, you will not be able to select a di
 
 For this, select **Load Drivers**.
 
+![](https://github.com/pyhype2/Hype2/blob/main/install/images/Winserver2k19-01Wiki.PNG)
+
 Now, Browse to find the driver CD in the list and select the folder according to the Windows version you want to install.
+
+![](https://github.com/pyhype2/Hype2/blob/main/install/images/Winserver2k19-00Wiki.PNG)
 
 Once loaded, you will be able to see the disks and continue a standard Windows Install.

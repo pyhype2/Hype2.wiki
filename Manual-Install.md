@@ -186,4 +186,8 @@ ProxyPassReverse  / https://<your_ip>:5007/
 </VirtualHost>
 ```
 
+NB: you can set the server_name to 
+`server_name  _;`
+
+This will allow to catch all traffic without filtering source.
 

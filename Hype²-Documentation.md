@@ -5,6 +5,10 @@
 [[Manual Install]]
 
 # Usage
+
+## User management
+[[User management]]
+
 ## Creation
 [[Create Network]]
 

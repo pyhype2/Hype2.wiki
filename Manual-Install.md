@@ -105,7 +105,7 @@ sqlite3 db.db
 INSERT INTO user (id,username,email,password) VALUES (1,'<you_username>','<your_email>','<your_previous_encrypted_password');
 ```
 
-##Configure Reverse Proxy to get access to Consoles
+## Configure Reverse Proxy to get access to Consoles
 
 In order to access to the consoles which are running websockets on other ports (6080 vor VNC and 5008 for Pyxterm),
 a Reverse proxy is needed.

@@ -7,4 +7,6 @@ It means that you will have to create the admin user in CLI if you want to be ab
 see [Create first user](https://github.com/pyhype2/Hype2/wiki/Manual-Install#create-first-user) in case of such situation.
 
 
+You have also in the same top right menu, a link to add a user adding his login, mail and password.
+
 

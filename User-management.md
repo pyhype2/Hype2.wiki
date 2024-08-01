@@ -1,0 +1,6 @@
+On top right menu, you have a Parameters link to see the list of users.
+This menu will allow you to see and delete users.
+
+Take care, it allows you also to delete all the users !
+It means that you will have to create the admin user in CLI if you want to be able to connect to interface again !
+
